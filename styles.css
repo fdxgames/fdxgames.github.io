@@ -171,20 +171,12 @@ a {
   letter-spacing: -0.02em;
 }
 
-.brand-mark {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  overflow: hidden;
-  border: 1px solid var(--amber-border);
-  box-shadow: 0 0 18px rgba(245, 158, 11, 0.25);
+.brand-logo {
+  height: 30px;
+  width: auto;
+  display: block;
   flex-shrink: 0;
-}
-
-.brand-mark img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  filter: drop-shadow(0 0 12px rgba(245, 158, 11, 0.25));
 }
 
 .brand-accent {
@@ -298,8 +290,24 @@ a {
   50% { opacity: 0.45; transform: scale(0.85); }
 }
 
+.hero-brand-lockup {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.hero-logo {
+  height: clamp(58px, 8vw, 88px);
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 24px rgba(245, 158, 11, 0.28));
+}
+
 .hero-title {
-  margin: 0 0 1.15rem;
+  margin: 0;
   font-family: var(--font-display);
   font-size: clamp(3rem, 7vw, 4.75rem);
   font-weight: 700;
@@ -875,6 +883,13 @@ a {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.6rem;
+}
+
+.footer-logo {
+  height: 20px;
+  width: auto;
+  display: block;
+  opacity: 0.9;
 }
 
 .footer-brand .brand-name {
