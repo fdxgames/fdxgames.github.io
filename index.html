@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>fdxgames — Bağımsız Oyun Stüdyosu</title>
+  <meta
+    name="description"
+    content="fdxgames resmi bio sitesi. Atmosferik 2D pixel-art bilim kurgu oyunları. Yakında çıkacak ilk oyunumuz: Son Vardiya - Miras."
+  />
+  <meta property="og:title" content="fdxgames — Bağımsız Oyun Stüdyosu" />
+  <meta
+    property="og:description"
+    content="Atmosferik 2D pixel-art bilim kurgu oyunları. İlk oyunumuz Son Vardiya - Miras yakında çıkıyor."
+  />
+  <meta property="og:image" content="./assets/images/son-vardiya-outpost.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#06080e" />
+
+  <link rel="icon" type="image/png" href="./assets/images/son-vardiya-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--amber" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--cyan" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="fdxgames ana sayfa">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="./assets/images/son-vardiya-icon.png" alt="" width="30" height="30" />
+        </span>
+        <span class="brand-name">fdx<span class="brand-accent">games</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana menü">
+        <a href="#hakkimizda" data-i18n="nav.about">Hakkımızda</a>
+        <a href="#oyunlarimiz" data-i18n="nav.games">Oyunlarımız</a>
+        <a href="#iletisim" data-i18n="nav.contact">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="lang-toggle"
+          class="lang-btn"
+          aria-label="Dili değiştir"
+          title="TR / EN"
+        >
+          EN
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero / Bio -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="./assets/images/planet-kepler.jpg" alt="" />
+        <div class="hero-backdrop-fade"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="studio-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.badge">BAĞIMSIZ OYUN STÜDYOSU</span>
+        </div>
+
+        <h1 class="hero-title">
+          fdx<span class="text-gradient">games</span>
+        </h1>
+
+        <p class="hero-lead" data-i18n="hero.lead">
+          Atmosferik 2D pixel-art bilim kurgu dünyaları, derin oynanış sistemleri ve keşif odaklı
+          bağımsız oyunlar geliştiriyoruz.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#oyunlarimiz" class="btn btn--primary" data-i18n="hero.ctaGames">
+            Oyunlarımızı İncele
+          </a>
+          <a href="#iletisim" class="btn btn--ghost" data-i18n="hero.ctaContact">
+            İletişime Geç
+          </a>
+        </div>
+
+        <dl class="studio-meta">
+          <div class="meta-item">
+            <dt data-i18n="meta.engineLabel">OYUN MOTORU</dt>
+            <dd>Godot Engine 4</dd>
+          </div>
+          <div class="meta-item">
+            <dt data-i18n="meta.focusLabel">ODAK</dt>
+            <dd data-i18n="meta.focusValue">2D Pixel Art &amp; Bilim Kurgu</dd>
+          </div>
+          <div class="meta-item">
+            <dt data-i18n="meta.statusLabel">AKTİF PROJE</dt>
+            <dd>Son Vardiya - Miras</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- About / Bio -->
+    <section id="hakkimizda" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="about.kicker">STÜDYO BİO</span>
+          <h2 class="section-title" data-i18n="about.title">Kimdir fdxgames?</h2>
+          <p class="section-desc" data-i18n="about.desc">
+            fdxgames; el emeği piksel sanatı, tatmin edici kaynak yönetimi ve gizemli gezegen
+            atmosferlerini bir araya getiren bağımsız bir oyun geliştirme stüdyosudur. Her projede
+            oyuncuya kendi stratejisini kurabileceği yaşayan dünyalar sunmayı hedefliyoruz.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon pillar-icon--amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3 data-i18n="about.p1Title">Katmanlı Oynanış</h3>
+            <p data-i18n="about.p1Desc">
+              Madencilik, üs inşası, filo lojistiği ve aksiyonu tek bir akıcı döngüde birleştiren
+              derin mekanikler.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon pillar-icon--cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+              </svg>
+            </div>
+            <h3 data-i18n="about.p2Title">El Yapımı Piksel Atmosfer</h3>
+            <p data-i18n="about.p2Desc">
+              Retro-endüstriyel bilim kurgu estetiği, yüksek kontrastlı ışıklandırma ve benzersiz
+              gezegen biyomları.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon pillar-icon--violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 3a14 14 0 0 0 0 18" />
+                <path d="M3 12h18" />
+              </svg>
+            </div>
+            <h3 data-i18n="about.p3Title">Bağımsız &amp; Oyuncu Odaklı</h3>
+            <p data-i18n="about.p3Desc">
+              Godot 4 ile geliştirilen, performansa ve topluluk geri bildirimlerine önem veren
+              modern indie yapımlar.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Games Showcase -->
+    <section id="oyunlarimiz" class="section section--games">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="games.kicker">OYUNLARIMIZ</span>
+          <h2 class="section-title" data-i18n="games.title">Geliştirme Aşamasındaki Yapım</h2>
+        </div>
+
+        <article class="game-showcase">
+          <!-- Visual Gallery -->
+          <div class="game-media">
+            <div class="gallery-stage">
+              <img
+                id="gallery-main-img"
+                src="./assets/images/son-vardiya-outpost.jpg"
+                alt="Son Vardiya - Miras üs ve maden operasyonu sahnesi"
+              />
+              <div class="stage-overlay">
+                <span class="coming-soon-badge" data-i18n="games.comingSoon">
+                  YAKINDA ÇIKACAK
+                </span>
+                <span id="gallery-caption" class="stage-caption">
+                  Üs &amp; Maden Operasyonu
+                </span>
+              </div>
+            </div>
+
+            <div class="gallery-thumbs" role="tablist" aria-label="Oyun görselleri">
+              <button
+                type="button"
+                class="thumb-btn is-active"
+                role="tab"
+                aria-selected="true"
+                data-src="./assets/images/son-vardiya-outpost.jpg"
+                data-caption-tr="Üs & Maden Operasyonu"
+                data-caption-en="Outpost & Mining Operation"
+                data-alt-tr="Son Vardiya - Miras üs ve maden operasyonu sahnesi"
+                data-alt-en="Son Vardiya - Miras outpost and mining operation scene"
+              >
+                <img src="./assets/images/son-vardiya-outpost.jpg" alt="" loading="lazy" />
+                <span data-i18n="gallery.t1">Üs</span>
+              </button>
+
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/planet-kepler.jpg"
+                data-caption-tr="Kepler–62f — Sınır Gezegeni"
+                data-caption-en="Kepler–62f — Frontier World"
+                data-alt-tr="Kepler–62f gezegeni yüzeyi ve maden kulesi"
+                data-alt-en="Kepler–62f planet surface and mining rig"
+              >
+                <img src="./assets/images/planet-kepler.jpg" alt="" loading="lazy" />
+                <span>Kepler–62f</span>
+              </button>
+
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/planet-asterion.jpg"
+                data-caption-tr="Asterion — Kristal Ay"
+                data-caption-en="Asterion — Crystalline Moon"
+                data-alt-tr="Asterion mor kristal ay manzarası"
+                data-alt-en="Asterion purple crystalline moon landscape"
+              >
+                <img src="./assets/images/planet-asterion.jpg" alt="" loading="lazy" />
+                <span>Asterion</span>
+              </button>
+
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/planet-pyra.jpg"
+                data-caption-tr="Pyra — Volkanik Dökümhane"
+                data-caption-en="Pyra — Volcanic Foundry"
+                data-alt-tr="Pyra volkanik endüstriyel gezegen manzarası"
+                data-alt-en="Pyra volcanic industrial planet landscape"
+              >
+                <img src="./assets/images/planet-pyra.jpg" alt="" loading="lazy" />
+                <span>Pyra</span>
+              </button>
+
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/son-vardiya-workbench.jpg"
+                data-caption-tr="Mühendis Tezgâhı & Planlar"
+                data-caption-en="Engineer Workbench & Blueprints"
+                data-alt-tr="Son Vardiya - Miras mühendis tezgahı ve maden planı"
+                data-alt-en="Son Vardiya - Miras engineer workbench and mine blueprint"
+              >
+                <img src="./assets/images/son-vardiya-workbench.jpg" alt="" loading="lazy" />
+                <span data-i18n="gallery.t5">Tezgâh</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Game Details -->
+          <div class="game-info">
+            <div class="game-header">
+              <img
+                class="game-icon"
+                src="./assets/images/son-vardiya-icon.png"
+                alt="Son Vardiya - Miras uygulama ikonu"
+                width="64"
+                height="64"
+              />
+              <div>
+                <div class="game-badges">
+                  <span class="tag tag--amber" data-i18n="games.comingSoon">YAKINDA ÇIKACAK</span>
+                  <span class="tag">2D Pixel Art</span>
+                  <span class="tag">Godot 4</span>
+                </div>
+                <h3 class="game-title">Son Vardiya - Miras</h3>
+              </div>
+            </div>
+
+            <p class="game-summary" data-i18n="games.summary">
+              Uzak gezegenlerin derinliklerine in, nadir cevher damarlarını kaz, kazıcı ve savunma
+              dronlarından oluşan filonu yönet ve kadim maden muhafızlarına karşı hayatta kal.
+              <strong>Son Vardiya - Miras</strong>; keşif, üs lojistiği ve aksiyonu birleştiren
+              2D bilim kurgu madencilik oyunudur.
+            </p>
+
+            <div class="feature-list">
+              <div class="feature-item">
+                <span class="feature-dot" aria-hidden="true"></span>
+                <div>
+                  <h4 data-i18n="games.f1Title">Gezegenler Arası Keşif</h4>
+                  <p data-i18n="games.f1Desc">
+                    Kepler–62f, Asterion ve Pyra başta olmak üzere farklı biyomlara sahip
+                    gezegenlerde 21 benzersiz cevheri keşfet.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-dot feature-dot--cyan" aria-hidden="true"></span>
+                <div>
+                  <h4 data-i18n="games.f2Title">Üs, Depo &amp; Filo Yönetimi</h4>
+                  <p data-i18n="games.f2Desc">
+                    Outpost ağları kur, kazıcı ve koruma dronlarını konuşlandır, lojistik
+                    hatlarıyla pasif koloni geliri üret.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-dot feature-dot--amber" aria-hidden="true"></span>
+                <div>
+                  <h4 data-i18n="games.f3Title">Geliştirilebilir Ekipmanlar</h4>
+                  <p data-i18n="games.f3Desc">
+                    Çok kademeli kazma, plazma silahı, jetpack, manyetik çapa ve koruyucu
+                    giysilerle daha derin katmanlara ulaş.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <span class="feature-dot feature-dot--violet" aria-hidden="true"></span>
+                <div>
+                  <h4 data-i18n="games.f4Title">Antik Muhafızlar &amp; Tehditler</h4>
+                  <p data-i18n="games.f4Desc">
+                    Uzaylı yaratıklara ve her gezegenin derinliklerinde bekleyen devasa antik
+                    reaktör muhafızlarına meydan oku.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="game-footer">
+              <div class="release-note">
+                <span class="release-label" data-i18n="games.releaseLabel">ÇIKIŞ DURUMU</span>
+                <span class="release-value" data-i18n="games.releaseValue">
+                  Yakında Çıkacak — Geliştirme Sürüyor
+                </span>
+              </div>
+              <a
+                href="mailto:fdxgamess1@gmail.com?subject=Son%20Vardiya%20-%20Miras%20Hakk%C4%B1nda"
+                class="btn btn--outline"
+                data-i18n="games.notifyBtn"
+              >
+                Bilgi Al / İletişime Geç
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="iletisim" class="section section--contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <span class="section-kicker" data-i18n="contact.kicker">İLETİŞİM</span>
+            <h2 class="section-title" data-i18n="contact.title">Bizimle İletişime Geçin</h2>
+            <p class="section-desc" data-i18n="contact.desc">
+              İş birliği, geri bildirim, basın veya <strong>Son Vardiya - Miras</strong> hakkında
+              sorularınız için doğrudan e-posta gönderebilirsiniz.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-box">
+              <span class="email-label" data-i18n="contact.emailLabel">E-POSTA ADRESİ</span>
+              <a href="mailto:fdxgamess1@gmail.com" class="email-address">
+                fdxgamess1@gmail.com
+              </a>
+            </div>
+
+            <div class="contact-buttons">
+              <a href="mailto:fdxgamess1@gmail.com" class="btn btn--primary" data-i18n="contact.sendBtn">
+                E-posta Gönder
+              </a>
+              <button
+                type="button"
+                id="copy-email-btn"
+                class="btn btn--ghost"
+                data-email="fdxgamess1@gmail.com"
+                data-i18n="contact.copyBtn"
+              >
+                Adresi Kopyala
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">fdx<span class="brand-accent">games</span></span>
+        <span class="footer-sep" aria-hidden="true">•</span>
+        <span data-i18n="footer.rights">© 2026 fdxgames. Tüm hakları saklıdır.</span>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:fdxgamess1@gmail.com">fdxgamess1@gmail.com</a>
+        <a href="#top" data-i18n="footer.top">Yukarı Çık ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
