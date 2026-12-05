@@ -27,6 +27,8 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <canvas id="starfield" class="bg-starfield" aria-hidden="true"></canvas>
+  <div class="bg-nebula" aria-hidden="true"></div>
   <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-glow bg-glow--amber" aria-hidden="true"></div>
   <div class="bg-glow bg-glow--cyan" aria-hidden="true"></div>
@@ -95,15 +97,15 @@
 
         <dl class="studio-meta">
           <div class="meta-item">
-            <dt data-i18n="meta.engineLabel">OYUN MOTORU</dt>
-            <dd>Godot Engine 4</dd>
+            <dt data-i18n="meta.genreLabel">TÜR</dt>
+            <dd data-i18n="meta.genreValue">Bilim Kurgu &amp; Keşif</dd>
           </div>
           <div class="meta-item">
-            <dt data-i18n="meta.focusLabel">ODAK</dt>
-            <dd data-i18n="meta.focusValue">2D Pixel Art &amp; Bilim Kurgu</dd>
+            <dt data-i18n="meta.focusLabel">SANAT TARZI</dt>
+            <dd data-i18n="meta.focusValue">2D Pixel Art</dd>
           </div>
           <div class="meta-item">
-            <dt data-i18n="meta.statusLabel">AKTİF PROJE</dt>
+            <dt data-i18n="meta.statusLabel">İLK OYUN</dt>
             <dd>Son Vardiya - Miras</dd>
           </div>
         </dl>
@@ -163,10 +165,10 @@
                 <path d="M3 12h18" />
               </svg>
             </div>
-            <h3 data-i18n="about.p3Title">Bağımsız &amp; Oyuncu Odaklı</h3>
+            <h3 data-i18n="about.p3Title">Bağımsız Ruh</h3>
             <p data-i18n="about.p3Desc">
-              Godot 4 ile geliştirilen, performansa ve topluluk geri bildirimlerine önem veren
-              modern indie yapımlar.
+              Tutkuyla şekillendirilen, keşif hissini ve oyuncu deneyimini merkeze alan özgün
+              bağımsız yapımlar.
             </p>
           </article>
         </div>
@@ -195,7 +197,7 @@
                   YAKINDA ÇIKACAK
                 </span>
                 <span id="gallery-caption" class="stage-caption">
-                  Üs &amp; Maden Operasyonu
+                  Yeraltı Maden Üssü &amp; Raylar
                 </span>
               </div>
             </div>
@@ -207,13 +209,28 @@
                 role="tab"
                 aria-selected="true"
                 data-src="./assets/images/son-vardiya-outpost.jpg"
-                data-caption-tr="Üs & Maden Operasyonu"
-                data-caption-en="Outpost & Mining Operation"
-                data-alt-tr="Son Vardiya - Miras üs ve maden operasyonu sahnesi"
-                data-alt-en="Son Vardiya - Miras outpost and mining operation scene"
+                data-caption-tr="Yeraltı Maden Üssü & Raylar"
+                data-caption-en="Underground Mining Outpost & Rails"
+                data-alt-tr="Son Vardiya - Miras yeraltı maden üssü ve rayları"
+                data-alt-en="Son Vardiya - Miras underground mining outpost and rails"
               >
                 <img src="./assets/images/son-vardiya-outpost.jpg" alt="" loading="lazy" />
                 <span data-i18n="gallery.t1">Üs</span>
+              </button>
+
+              <button
+                type="button"
+                class="thumb-btn"
+                role="tab"
+                aria-selected="false"
+                data-src="./assets/images/son-vardiya-cave.jpg"
+                data-caption-tr="Derin Mağara Katmanları"
+                data-caption-en="Deep Cavern Strata"
+                data-alt-tr="Son Vardiya - Miras derin yeraltı mağaraları"
+                data-alt-en="Son Vardiya - Miras deep underground caverns"
+              >
+                <img src="./assets/images/son-vardiya-cave.jpg" alt="" loading="lazy" />
+                <span data-i18n="gallery.t2">Mağara</span>
               </button>
 
               <button
@@ -292,7 +309,7 @@
                 <div class="game-badges">
                   <span class="tag tag--amber" data-i18n="games.comingSoon">YAKINDA ÇIKACAK</span>
                   <span class="tag">2D Pixel Art</span>
-                  <span class="tag">Godot 4</span>
+                  <span class="tag" data-i18n="games.genreTag">Bilim Kurgu</span>
                 </div>
                 <h3 class="game-title">Son Vardiya - Miras</h3>
               </div>

@@ -50,7 +50,13 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background-color: var(--bg);
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -10%, rgba(28, 43, 82, 0.72), transparent 65%),
+    radial-gradient(ellipse 70% 50% at 88% 36%, rgba(56, 189, 248, 0.14), transparent 62%),
+    radial-gradient(ellipse 65% 55% at 12% 72%, rgba(245, 158, 11, 0.13), transparent 62%),
+    radial-gradient(ellipse 80% 60% at 60% 100%, rgba(109, 40, 217, 0.18), transparent 65%),
+    linear-gradient(180deg, #070b16 0%, #090e1d 42%, #070a14 100%);
+  background-attachment: fixed;
   color: var(--text);
   line-height: 1.6;
   overflow-x: hidden;
@@ -67,42 +73,65 @@ a {
   text-decoration: none;
 }
 
-/* Subtle ambient background layers */
-.bg-grid {
+/* Rich atmospheric background layers */
+.bg-starfield {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -4;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+.bg-nebula {
   position: fixed;
   inset: 0;
   z-index: -3;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(245, 158, 11, 0.16) 0%, transparent 42%),
+    radial-gradient(circle at 82% 18%, rgba(56, 189, 248, 0.18) 0%, transparent 44%),
+    radial-gradient(circle at 52% 64%, rgba(139, 92, 246, 0.14) 0%, transparent 48%),
+    radial-gradient(circle at 80% 88%, rgba(245, 158, 11, 0.12) 0%, transparent 40%);
+  filter: blur(28px);
+}
+
+.bg-grid {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 35%, transparent 100%);
+    linear-gradient(rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 85% 65% at 50% 15%, #000 35%, transparent 100%);
   pointer-events: none;
 }
 
 .bg-glow {
   position: fixed;
   border-radius: 50%;
-  filter: blur(120px);
+  filter: blur(110px);
   z-index: -2;
   pointer-events: none;
-  opacity: 0.22;
+  opacity: 0.34;
 }
 
 .bg-glow--amber {
-  width: 520px;
-  height: 520px;
-  top: -180px;
-  left: -120px;
-  background: radial-gradient(circle, var(--amber), transparent 70%);
+  width: 580px;
+  height: 580px;
+  top: -160px;
+  left: -140px;
+  background: radial-gradient(circle, var(--amber), transparent 68%);
 }
 
 .bg-glow--cyan {
-  width: 560px;
-  height: 560px;
-  top: 240px;
+  width: 620px;
+  height: 620px;
+  top: 220px;
   right: -180px;
-  background: radial-gradient(circle, var(--cyan), transparent 70%);
+  background: radial-gradient(circle, var(--cyan), transparent 68%);
 }
 
 .container {
@@ -222,17 +251,17 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 40%;
-  opacity: 0.22;
-  filter: saturate(1.15);
+  object-position: center 38%;
+  opacity: 0.46;
+  filter: saturate(1.18) contrast(1.06);
 }
 
 .hero-backdrop-fade {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 80% 70% at 50% 30%, rgba(6, 8, 14, 0.35), rgba(6, 8, 14, 0.92)),
-    linear-gradient(180deg, rgba(6, 8, 14, 0.5) 0%, rgba(6, 8, 14, 0.98) 100%);
+    radial-gradient(ellipse 75% 65% at 28% 45%, rgba(7, 11, 22, 0.72), rgba(7, 11, 22, 0.32) 60%, rgba(7, 11, 22, 0.85)),
+    linear-gradient(180deg, rgba(7, 11, 22, 0.42) 0%, rgba(7, 11, 22, 0.25) 45%, rgba(7, 11, 22, 0.96) 100%);
 }
 
 .hero-inner {
@@ -422,15 +451,19 @@ a {
 }
 
 .pillar-card {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
+  background: rgba(13, 19, 34, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
   border-radius: var(--radius-md);
   padding: 1.65rem;
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
 }
 
 .pillar-card:hover {
-  border-color: var(--border-strong);
+  background: rgba(18, 26, 46, 0.82);
+  border-color: rgba(255, 255, 255, 0.18);
   transform: translateY(-2px);
 }
 
@@ -481,9 +514,13 @@ a {
    ========================================================================== */
 
 .section--games {
-  background: linear-gradient(180deg, rgba(12, 16, 26, 0.55) 0%, rgba(6, 8, 14, 0) 100%);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(7, 11, 22, 0.88) 0%, rgba(9, 14, 28, 0.78) 50%, rgba(7, 11, 22, 0.92) 100%),
+    url("./assets/images/son-vardiya-cave.jpg") center / cover no-repeat;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .game-showcase {
@@ -491,11 +528,13 @@ a {
   grid-template-columns: 1.15fr 1fr;
   gap: 2.25rem;
   align-items: start;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
+  background: rgba(11, 16, 29, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: var(--shadow-lg), inset 0 1px 0 rgba(255, 255, 255, 0.08);
   border-radius: var(--radius-lg);
   padding: 1.75rem;
-  box-shadow: var(--shadow-lg);
 }
 
 .gallery-stage {
@@ -561,8 +600,8 @@ a {
 
 .gallery-thumbs {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0.6rem;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.55rem;
   margin-top: 0.85rem;
 }
 
@@ -756,9 +795,13 @@ a {
   gap: 2.25rem;
   align-items: center;
   background:
-    radial-gradient(ellipse 65% 80% at 100% 0%, rgba(56, 189, 248, 0.1), transparent 70%),
-    var(--bg-elevated);
-  border: 1px solid var(--border);
+    radial-gradient(ellipse 65% 80% at 100% 0%, rgba(56, 189, 248, 0.16), transparent 68%),
+    radial-gradient(ellipse 60% 80% at 0% 100%, rgba(245, 158, 11, 0.12), transparent 68%),
+    rgba(13, 19, 34, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: var(--shadow-lg), inset 0 1px 0 rgba(255, 255, 255, 0.08);
   border-radius: var(--radius-lg);
   padding: 2.5rem;
 }

@@ -11,10 +11,11 @@
         "Atmosferik 2D pixel-art bilim kurgu dünyaları, derin oynanış sistemleri ve keşif odaklı bağımsız oyunlar geliştiriyoruz.",
       "hero.ctaGames": "Oyunlarımızı İncele",
       "hero.ctaContact": "İletişime Geç",
-      "meta.engineLabel": "OYUN MOTORU",
-      "meta.focusLabel": "ODAK",
-      "meta.focusValue": "2D Pixel Art & Bilim Kurgu",
-      "meta.statusLabel": "AKTİF PROJE",
+      "meta.genreLabel": "TÜR",
+      "meta.genreValue": "Bilim Kurgu & Keşif",
+      "meta.focusLabel": "SANAT TARZI",
+      "meta.focusValue": "2D Pixel Art",
+      "meta.statusLabel": "İLK OYUN",
       "about.kicker": "STÜDYO BİO",
       "about.title": "Kimdir fdxgames?",
       "about.desc":
@@ -25,12 +26,13 @@
       "about.p2Title": "El Yapımı Piksel Atmosfer",
       "about.p2Desc":
         "Retro-endüstriyel bilim kurgu estetiği, yüksek kontrastlı ışıklandırma ve benzersiz gezegen biyomları.",
-      "about.p3Title": "Bağımsız & Oyuncu Odaklı",
+      "about.p3Title": "Bağımsız Ruh",
       "about.p3Desc":
-        "Godot 4 ile geliştirilen, performansa ve topluluk geri bildirimlerine önem veren modern indie yapımlar.",
+        "Tutkuyla şekillendirilen, keşif hissini ve oyuncu deneyimini merkeze alan özgün bağımsız yapımlar.",
       "games.kicker": "OYUNLARIMIZ",
       "games.title": "Geliştirme Aşamasındaki Yapım",
       "games.comingSoon": "YAKINDA ÇIKACAK",
+      "games.genreTag": "Bilim Kurgu",
       "games.summary":
         "Uzak gezegenlerin derinliklerine in, nadir cevher damarlarını kaz, kazıcı ve savunma dronlarından oluşan filonu yönet ve kadim maden muhafızlarına karşı hayatta kal. <strong>Son Vardiya - Miras</strong>; keşif, üs lojistiği ve aksiyonu birleştiren 2D bilim kurgu madencilik oyunudur.",
       "games.f1Title": "Gezegenler Arası Keşif",
@@ -49,6 +51,7 @@
       "games.releaseValue": "Yakında Çıkacak — Geliştirme Sürüyor",
       "games.notifyBtn": "Bilgi Al / İletişime Geç",
       "gallery.t1": "Üs",
+      "gallery.t2": "Mağara",
       "gallery.t5": "Tezgâh",
       "contact.kicker": "İLETİŞİM",
       "contact.title": "Bizimle İletişime Geçin",
@@ -70,10 +73,11 @@
         "We craft atmospheric 2D pixel-art sci-fi worlds, deep gameplay systems, and exploration-driven indie games.",
       "hero.ctaGames": "Explore Our Games",
       "hero.ctaContact": "Get in Touch",
-      "meta.engineLabel": "GAME ENGINE",
-      "meta.focusLabel": "FOCUS",
-      "meta.focusValue": "2D Pixel Art & Sci-Fi",
-      "meta.statusLabel": "ACTIVE PROJECT",
+      "meta.genreLabel": "GENRE",
+      "meta.genreValue": "Sci-Fi & Exploration",
+      "meta.focusLabel": "ART STYLE",
+      "meta.focusValue": "2D Pixel Art",
+      "meta.statusLabel": "FIRST TITLE",
       "about.kicker": "STUDIO BIO",
       "about.title": "Who is fdxgames?",
       "about.desc":
@@ -84,12 +88,13 @@
       "about.p2Title": "Handcrafted Pixel Atmosphere",
       "about.p2Desc":
         "Retro-industrial sci-fi aesthetics, high-contrast lighting, and distinct planetary biomes.",
-      "about.p3Title": "Indie & Player-First",
+      "about.p3Title": "Indie Spirit",
       "about.p3Desc":
-        "Modern indie titles built with Godot 4, focused on crisp performance and community feedback.",
+        "Original indie worlds shaped with passion, centered on discovery and player experience.",
       "games.kicker": "OUR GAMES",
       "games.title": "Currently in Development",
       "games.comingSoon": "COMING SOON",
+      "games.genreTag": "Sci-Fi",
       "games.summary":
         "Delve beneath distant planets, mine rare mineral veins, command your fleet of mining and defense drones, and survive ancient archive guardians. <strong>Son Vardiya - Miras</strong> is a 2D sci-fi mining game combining exploration, outpost logistics, and action.",
       "games.f1Title": "Interplanetary Exploration",
@@ -108,6 +113,7 @@
       "games.releaseValue": "Coming Soon — In Active Development",
       "games.notifyBtn": "Inquire / Contact Us",
       "gallery.t1": "Outpost",
+      "gallery.t2": "Caverns",
       "gallery.t5": "Workbench",
       "contact.kicker": "CONTACT",
       "contact.title": "Get in Touch",
@@ -226,6 +232,77 @@
       } catch (_err) {
         window.location.href = "mailto:" + email;
       }
+    });
+  }
+  /* Twinkling deep-space starfield background */
+  const canvas = document.getElementById("starfield");
+  if (canvas && canvas.getContext) {
+    const ctx = canvas.getContext("2d");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let stars = [];
+    let width = 0;
+    let height = 0;
+
+    function initStars() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const count = Math.min(160, Math.max(70, Math.floor((width * height) / 11000)));
+      const palette = [
+        [241, 245, 249],
+        [241, 245, 249],
+        [186, 230, 253],
+        [253, 230, 138],
+        [196, 181, 253],
+      ];
+
+      stars = Array.from({ length: count }, () => {
+        const rgb = palette[Math.floor(Math.random() * palette.length)];
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: Math.random() * 1.45 + 0.35,
+          baseAlpha: Math.random() * 0.55 + 0.2,
+          phase: Math.random() * Math.PI * 2,
+          speed: Math.random() * 0.015 + 0.004,
+          driftY: Math.random() * 0.06 + 0.015,
+          rgb,
+        };
+      });
+    }
+
+    function drawFrame() {
+      ctx.clearRect(0, 0, width, height);
+      for (let i = 0; i < stars.length; i++) {
+        const s = stars[i];
+        if (!reducedMotion) {
+          s.phase += s.speed;
+          s.y -= s.driftY;
+          if (s.y < -4) {
+            s.y = height + 4;
+            s.x = Math.random() * width;
+          }
+        }
+        const alpha = Math.max(0.08, Math.min(0.95, s.baseAlpha + Math.sin(s.phase) * 0.24));
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${s.rgb[0]}, ${s.rgb[1]}, ${s.rgb[2]}, ${alpha.toFixed(3)})`;
+        ctx.fill();
+      }
+      if (!reducedMotion) {
+        window.requestAnimationFrame(drawFrame);
+      }
+    }
+
+    initStars();
+    drawFrame();
+    window.addEventListener("resize", () => {
+      initStars();
+      if (reducedMotion) drawFrame();
     });
   }
 })();
