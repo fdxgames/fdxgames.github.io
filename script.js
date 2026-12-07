@@ -66,6 +66,7 @@
       "contact.copied": "Kopyalandı!",
       "footer.rights": "© 2026 fdxgames. Tüm hakları saklıdır.",
       "footer.privacy": "Gizlilik Politikası",
+      "footer.terms": "Hizmet Şartları",
       "footer.top": "Yukarı Çık ↑",
 
       /* Dedicated Game Page (/last-shift/) */
@@ -79,6 +80,7 @@
       "gp.ctaGallery": "Ekran Görüntüleri",
       "gp.ctaFeatures": "Özellikler",
       "gp.ctaPrivacy": "Gizlilik Politikası",
+      "gp.ctaTerms": "Hizmet Şartları",
       "gp.galleryKicker": "SAHA GÖRÜNTÜLERİ",
       "gp.galleryTitle": "Keşif, Üs & Biyomlar",
       "gp.planetsKicker": "ÜÇ DÜNYA",
@@ -170,6 +172,47 @@
         "Bu gizlilik politikası veya oyun hakkında sorularınız için doğrudan <a href=\"mailto:fdxgamess1@gmail.com\">fdxgamess1@gmail.com</a> adresinden fdxgames ile iletişime geçebilirsiniz.",
       "pp.backGameBtn": "← Oyun Sayfasına Dön",
       "pp.homeBtn": "fdxgames Ana Sayfa",
+
+      /* Terms of Service Page (/last-shift/terms-of-service/) */
+      "tos.breadcrumbTerms": "Hizmet Şartları",
+      "tos.kicker": "YASAL & KULLANIM KOŞULLARI",
+      "tos.title": "Son Vardiya (Last Shift) — Hizmet Şartları",
+      "tos.subtitle":
+        "Bu Hizmet Şartları, fdxgames tarafından geliştirilen ve yayınlanan Son Vardiya (İngilizce adıyla Last Shift) oyununa erişiminizi ve kullanımınızı düzenler.",
+      "tos.callout":
+        "<strong>Özet:</strong> Son Vardiya (Last Shift) oyununu indirerek veya oynayarak oyunu bu şartlara uygun biçimde kişisel, ticari olmayan eğlence amacıyla kullanmayı kabul etmiş olursunuz.",
+      "tos.h1": "1. Şartların Kabulü",
+      "tos.p1a":
+        "<strong>Son Vardiya</strong> (<strong>Last Shift</strong>) oyununu indirerek, yükleyerek veya oynayarak bu Hizmet Şartları'nı ve <a href=\"../privacy-policy/\">Gizlilik Politikamızı</a> kabul etmiş olursunuz. Bu şartları kabul etmiyorsanız lütfen oyunu yüklemeyin veya kullanmayın.",
+      "tos.h2": "2. Lisans ve İzin Verilen Kullanım",
+      "tos.p2a":
+        "fdxgames, Son Vardiya oyununu kişisel ve ticari olmayan eğlence amacıyla kullanmanız için size sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir lisans verir. Aşağıdakileri yapmamayı kabul edersiniz:",
+      "tos.l2_1":
+        "Yazılı izin olmadan oyunu veya oyun varlıklarını kopyalamak, yeniden dağıtmak, satmak, kiralamak veya alt lisanslamak",
+      "tos.l2_2":
+        "Yürürlükteki yasaların açıkça izin verdiği durumlar dışında oyun dosyalarını tersine mühendisliğe tabi tutmak, kaynak koda dönüştürmek veya değiştirmek",
+      "tos.l2_3":
+        "Oyunu yasa dışı, kötüye kullanım içeren veya ticari herhangi bir amaçla kullanmak",
+      "tos.h3": "3. Sanal Para, İlerleme ve Güncellemeler",
+      "tos.p3a":
+        "Oyun içi tüm krediler, kazılan cevherler, ekipmanlar, outpostlar ve ilerleme öğeleri yalnızca oyun içinde var olur ve gerçek dünyada hiçbir parasal değere sahip değildir; uygulama dışında nakde çevrilemez.",
+      "tos.p3b":
+        "fdxgames gelecekteki sürümlerde özellikleri güncelleyebilir, dengeleyebilir, değiştirebilir veya sonlandırabilir. İlerleyen bir sürümde isteğe bağlı uygulama içi satın alımlar veya ödüllü özellikler eklenirse ilgili mağaza koşulları (Google Play Şartları gibi) da geçerli olur.",
+      "tos.h4": "4. Yerel Kayıtlar ve Veri Sorumluluğu",
+      "tos.p4a":
+        "Oyun ilerlemeniz yalnızca kendi cihazınızda yerel olarak saklanır. Uygulamayı kaldırmak, uygulama verilerini temizlemek veya cihazınıza erişimi kaybetmek kayıt dosyalarınızı kalıcı olarak silebilir. fdxgames yerel kayıt verilerinin kaybından sorumlu değildir.",
+      "tos.h5": "5. Fikri Mülkiyet",
+      "tos.p5a":
+        "Son Vardiya (Last Shift) ve fdxgames ile ilişkili tüm görseller, piksel tasarımlar, sesler, kodlar, arayüz tasarımları, metinler ve markalar fdxgames'in veya ilgili lisans sahiplerinin fikri mülkiyetidir.",
+      "tos.h6": "6. Sorumluluk Reddi ve Sınırlandırma",
+      "tos.p6a":
+        "Son Vardiya; açık veya zımni hiçbir garanti olmaksızın \"olduğu gibi\" ve \"mevcut olduğu şekliyle\" sunulmaktadır. Yürürlükteki yasaların izin verdiği azami ölçüde fdxgames, oyunun kullanımından doğabilecek dolaylı, arızi veya sonuçsal zararlardan sorumlu tutulamaz.",
+      "tos.h7": "7. Şartlarda Değişiklik",
+      "tos.p7a":
+        "Bu Hizmet Şartları'nı zaman zaman güncelleyebiliriz. Güncel sürüm ve yürürlük tarihi bu sayfada yayınlanır; oyunu kullanmaya devam etmeniz güncellenmiş şartları kabul ettiğiniz anlamına gelir.",
+      "tos.h8": "8. İletişim",
+      "tos.p8a":
+        "Bu Hizmet Şartları hakkında sorularınız için <a href=\"mailto:fdxgamess1@gmail.com\">fdxgamess1@gmail.com</a> adresinden fdxgames ile iletişime geçebilirsiniz.",
     },
     en: {
       "nav.about": "About",
@@ -235,6 +278,7 @@
       "contact.copied": "Copied!",
       "footer.rights": "© 2026 fdxgames. All rights reserved.",
       "footer.privacy": "Privacy Policy",
+      "footer.terms": "Terms of Service",
       "footer.top": "Back to Top ↑",
 
       /* Dedicated Game Page (/last-shift/) */
@@ -248,6 +292,7 @@
       "gp.ctaGallery": "Screenshots",
       "gp.ctaFeatures": "Features",
       "gp.ctaPrivacy": "Privacy Policy",
+      "gp.ctaTerms": "Terms of Service",
       "gp.galleryKicker": "FIELD GALLERY",
       "gp.galleryTitle": "Exploration, Base & Biomes",
       "gp.planetsKicker": "THREE WORLDS",
@@ -339,6 +384,47 @@
         "If you have any questions regarding this Privacy Policy or Last Shift, please contact fdxgames directly at <a href=\"mailto:fdxgamess1@gmail.com\">fdxgamess1@gmail.com</a>.",
       "pp.backGameBtn": "← Back to Game Page",
       "pp.homeBtn": "fdxgames Home",
+
+      /* Terms of Service Page (/last-shift/terms-of-service/) */
+      "tos.breadcrumbTerms": "Terms of Service",
+      "tos.kicker": "LEGAL & USAGE TERMS",
+      "tos.title": "Last Shift (Son Vardiya) — Terms of Service",
+      "tos.subtitle":
+        "These Terms of Service govern your access to and use of Last Shift (localized as Son Vardiya in Turkish), developed and published by fdxgames.",
+      "tos.callout":
+        "<strong>Summary:</strong> By downloading or playing Last Shift (Son Vardiya), you agree to use the game for personal, non-commercial entertainment in accordance with these terms.",
+      "tos.h1": "1. Acceptance of Terms",
+      "tos.p1a":
+        "By downloading, installing, or playing <strong>Last Shift</strong> (<strong>Son Vardiya</strong>), you agree to be bound by these Terms of Service and our <a href=\"../privacy-policy/\">Privacy Policy</a>. If you do not agree to these terms, please do not install or use the game.",
+      "tos.h2": "2. License & Permitted Use",
+      "tos.p2a":
+        "fdxgames grants you a limited, non-exclusive, non-transferable, revocable license to use Last Shift for personal, non-commercial entertainment. You agree not to:",
+      "tos.l2_1":
+        "Copy, redistribute, sell, rent, or sublicense the game or its assets without written permission",
+      "tos.l2_2":
+        "Reverse-engineer, decompile, or modify the game files except where explicitly permitted by applicable law",
+      "tos.l2_3":
+        "Use the game for any unlawful, abusive, or commercial purpose",
+      "tos.h3": "3. Virtual Currency, Progress & Updates",
+      "tos.p3a":
+        "All in-game credits, mined ores, equipment, outposts, and progression items exist solely within the game and hold no real-world monetary value. They cannot be exchanged or redeemed for cash outside the application.",
+      "tos.p3b":
+        "fdxgames may update, rebalance, modify, or discontinue features in future versions. If optional in-app purchases or rewarded features are introduced in a later release, applicable platform store terms (such as Google Play Terms) will also apply.",
+      "tos.h4": "4. Local Saves & Data Responsibility",
+      "tos.p4a":
+        "Game progress is stored locally on your device. Uninstalling the app, clearing app data, or losing access to your device may permanently remove your save files. fdxgames is not responsible for lost local save data.",
+      "tos.h5": "5. Intellectual Property",
+      "tos.p5a":
+        "All artwork, pixel sprites, audio, code, UI designs, text, and trademarks associated with Last Shift (Son Vardiya) and fdxgames are the intellectual property of fdxgames or its respective licensors.",
+      "tos.h6": "6. Disclaimer & Limitation of Liability",
+      "tos.p6a":
+        "Last Shift is provided on an \"as is\" and \"as available\" basis without warranties of any kind, express or implied. To the maximum extent permitted by applicable law, fdxgames shall not be liable for any indirect, incidental, or consequential damages arising from your use of the game.",
+      "tos.h7": "7. Changes to These Terms",
+      "tos.p7a":
+        "We may revise these Terms of Service from time to time. The updated version and effective date will be posted on this page, and continued use of the game constitutes acceptance of the revised terms.",
+      "tos.h8": "8. Contact Us",
+      "tos.p8a":
+        "If you have any questions about these Terms of Service, please contact fdxgames at <a href=\"mailto:fdxgamess1@gmail.com\">fdxgamess1@gmail.com</a>.",
     },
   };
 
