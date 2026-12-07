@@ -50,6 +50,9 @@
       "games.releaseLabel": "ÇIKIŞ DURUMU",
       "games.releaseValue": "Yakında Çıkacak — Geliştirme Sürüyor",
       "games.notifyBtn": "Bilgi Al / İletişime Geç",
+      "games.pageBtn": "Oyun Sayfasını Aç",
+      "games.privacyBtn": "Gizlilik Politikası",
+      "nav.gamePage": "Son Vardiya",
       "gallery.t1": "Üs",
       "gallery.t2": "Mağara",
       "gallery.t5": "Tezgâh",
@@ -62,7 +65,113 @@
       "contact.copyBtn": "Adresi Kopyala",
       "contact.copied": "Kopyalandı!",
       "footer.rights": "© 2026 fdxgames. Tüm hakları saklıdır.",
+      "footer.privacy": "Gizlilik Politikası",
       "footer.top": "Yukarı Çık ↑",
+
+      /* Dedicated Game Page (/last-shift/) */
+      "gp.breadcrumbGame": "Son Vardiya",
+      "gp.badgePlatform1": "Android · Google Play",
+      "gp.badgePlatform2": "Windows",
+      "gp.badgeOffline": "Çevrimdışı · Reklamsız",
+      "gp.title": "Son Vardiya - Miras",
+      "gp.lead":
+        "Babanın madencilik şirketi sana kaldı — 248.000 kredilik borçları da öyle. Derin katmanlara in, otonom dron filonu kur, yeraltı outpostlarını savun ve her gezegenin Arşiv Muhafızı'nı yen.",
+      "gp.ctaGallery": "Ekran Görüntüleri",
+      "gp.ctaFeatures": "Özellikler",
+      "gp.ctaPrivacy": "Gizlilik Politikası",
+      "gp.galleryKicker": "SAHA GÖRÜNTÜLERİ",
+      "gp.galleryTitle": "Keşif, Üs & Biyomlar",
+      "gp.planetsKicker": "ÜÇ DÜNYA",
+      "gp.planetsTitle": "Katmanlı Gezegenler",
+      "gp.planetsDesc":
+        "Her gezegen kendine özgü yeraltı katmanları, tehlike bölgeleri, nadir cevherler ve devasa bir Arşiv Muhafızı barındırır.",
+      "gp.p1Tag": "SINIR GEZEGENİ",
+      "gp.p1Desc":
+        "Tortul sınırlar, kristal galerileri, gaz sızıntılı tesisler ve termal yarıklar arasında 7 yerli cevheri kaz.",
+      "gp.p2Tag": "KRİSTAL AY",
+      "gp.p2Desc":
+        "Mor kristal tabakaları, hızlı uzaylı yaratıklar ve yüksek enerjili yörünge muhafızına karşı gelişmiş donanımla ilerle.",
+      "gp.p3Tag": "VOLKANİK DÖKÜMHANE",
+      "gp.p3Desc":
+        "Kızıl kül, cüruf katmanları ve yoğun termal riskler altında nadir osmiyum ve pyriton damarlarına ulaş.",
+      "gp.featKicker": "OYNANIŞ SİSTEMLERİ",
+      "gp.featTitle": "Temel Mekanikler",
+      "gp.f1Title": "21 Cevher & Katmanlı Kazı",
+      "gp.f1Desc":
+        "Derine indikçe O₂ yönetimi, gaz filtreleri, ısı yalıtımı ve çok kademeli kazma gücü önem kazanır.",
+      "gp.f2Title": "Otomatik Outpost & Baskınlar",
+      "gp.f2Desc":
+        "Mahzen odalarını temizle, üretim outpostlarına dönüştür, taret ve tahkimatlarla dalgalara karşı savun.",
+      "gp.f3Title": "Kazıcı & Savunma Dronları",
+      "gp.f3Desc":
+        "Paletli ve uçan kazıcı dronelar ile taşıyıcı gemiler kurarak üs deposuna sürekli cevher akışı sağla.",
+      "gp.f4Title": "Yetenek Ağacı & Donanım",
+      "gp.f4Desc":
+        "Jetpack, manyetik kanca, plazma tabancası, delme/sekme modları ve saha önbellekleri ile stratejini kur.",
+      "gp.f5Title": "Arşiv Muhafızları",
+      "gp.f5Desc":
+        "Mühürlü mahzen arenalarında çok fazlı dev muhafızlarla savaş ve babanın bıraktığı mirası çöz.",
+      "gp.f6Title": "%100 Çevrimdışı & Reklamsız",
+      "gp.f6Desc":
+        "Hesap, internet bağlantısı veya reklam olmadan yalnızca saf oynanış; ilerlemen cihazında güvenle saklanır.",
+      "gp.specsKicker": "TEKNİK BİLGİLER",
+      "gp.specsTitle": "Sürüm & Güvenlik Özeti",
+      "gp.sDevLabel": "Geliştirici",
+      "gp.sPkgLabel": "Paket Kimliği",
+      "gp.sVerLabel": "Sürüm",
+      "gp.sPlatLabel": "Platformlar",
+      "gp.sPlatVal": "Android 8.0+ / Windows 64-bit",
+      "gp.sLangLabel": "Diller",
+      "gp.sLangVal": "Türkçe (Son Vardiya) · English (Last Shift)",
+      "gp.sDataLabel": "Veri Toplama",
+      "gp.sDataVal": "Yok — %100 Çevrimdışı & Reklamsız",
+
+      /* Privacy Policy Page (/last-shift/privacy-policy/) */
+      "pp.breadcrumbPolicy": "Gizlilik Politikası",
+      "pp.kicker": "YASAL & GOOGLE PLAY BİLGİLENDİRME",
+      "pp.title": "Son Vardiya (Last Shift) — Gizlilik Politikası",
+      "pp.subtitle":
+        "Bu gizlilik politikası, fdxgames tarafından geliştirilen Son Vardiya (İngilizce adıyla Last Shift) mobil ve masaüstü oyunu için geçerlidir.",
+      "pp.metaAppLabel": "UYGULAMA ADI",
+      "pp.metaAppVal": "Son Vardiya / Last Shift",
+      "pp.metaPkgLabel": "PAKET KİMLİĞİ",
+      "pp.metaDevLabel": "GELİŞTİRİCİ",
+      "pp.metaDateLabel": "SON GÜNCELLEME",
+      "pp.metaDateVal": "8 Aralık 2026",
+      "pp.callout":
+        "<strong>Özet:</strong> Son Vardiya (Last Shift) tamamen çevrimdışı oynanan tek oyunculu bir oyundur. fdxgames hiçbir kişisel veriyi toplamaz, saklamaz, işlemez, satmaz veya üçüncü taraflarla paylaşmaz.",
+      "pp.h1": "1. Genel Bakış",
+      "pp.p1a":
+        "<strong>fdxgames</strong> olarak oyuncu gizliliğine büyük önem veriyoruz. <strong>Son Vardiya</strong> (Google Play ve uluslararası sürümlerde <strong>Last Shift</strong>, paket kimliği <code>com.lastshift.game</code>), kullanıcı hesabı, giriş ekranı veya çevrimiçi sunucu bağlantısı gerektirmeden oynanabilecek şekilde tasarlanmıştır.",
+      "pp.h2": "2. Toplamadığımız Veriler",
+      "pp.p2a": "Oyunumuz aşağıdaki verilerin <strong>hiçbirini toplamaz</strong> veya sunuculara aktarmaz:",
+      "pp.l2_1": "Ad, e-posta adresi, telefon numarası veya kullanıcı hesabı kimlik bilgileri",
+      "pp.l2_2": "Hassas veya yaklaşık konum (GPS) verileri",
+      "pp.l2_3": "Reklam kimliği (AAID/IDFA), cihaz parmak izi veya analiz/telemetri kayıtları",
+      "pp.l2_4": "Kişiler, fotoğraflar, dosyalar, mikrofon veya kamera verileri",
+      "pp.l2_5": "Ödeme veya finansal işlem bilgileri",
+      "pp.h3": "3. Yerel Kayıt Verileri ve Çevrimdışı Depolama",
+      "pp.p3a":
+        "Oyun içi ilerlemeniz (kazılan cevherler, kredi ve şirket borcu, yetenek ağacı, outpost durumları, ses/dil tercihleri ve şirket adı) yalnızca kendi cihazınızın yerel uygulama depolama alanında saklanır.",
+      "pp.p3b":
+        "Bu yerel kayıt dosyası fdxgames tarafından okunmaz veya dış sunuculara gönderilmez. Oyunu cihazınızdan kaldırdığınızda veya uygulama verilerini temizlediğinizde yerel kayıt dosyaları otomatik olarak silinir.",
+      "pp.h4": "4. Reklamlar, Analiz ve Üçüncü Taraf SDK'lar",
+      "pp.p4a":
+        "Son Vardiya (Last Shift) içinde <strong>hiçbir reklam</strong>, reklam ağı SDK'sı, davranışsal izleme aracı veya üçüncü taraf veri analiz servisi bulunmamaktadır.",
+      "pp.h5": "5. Cihaz İzinleri",
+      "pp.p5a":
+        "Oyun; kamera, mikrofon, konum, kişiler veya harici depolama gibi hassas cihaz izinlerinin hiçbirini talep etmez. Oyun motoru derlemesinde yer alabilecek standart yerel ağ izni yalnızca cihaz içi varlık yükleme mekanizması tarafından kullanılmakta olup herhangi bir dış sunucuya veri gönderimi yapılmaz.",
+      "pp.h6": "6. Çocukların Gizliliği",
+      "pp.p6a":
+        "Uygulama 13 yaş ve üzeri genel oyuncu kitlesine yöneliktir. Oyun hiçbir kullanıcıdan kişisel veri toplamadığı için çocuklardan da bilerek veya bilmeyerek kişisel bilgi toplanmaz.",
+      "pp.h7": "7. Politika Güncellemeleri",
+      "pp.p7a":
+        "Gelecekteki sürümlerde yeni çevrimiçi özellikler eklenmesi hâlinde bu gizlilik politikası güncellenecek ve yeni yürürlük tarihi bu sayfada açıkça yayınlanacaktır.",
+      "pp.h8": "8. İletişim",
+      "pp.p8a":
+        "Bu gizlilik politikası veya oyun hakkında sorularınız için doğrudan <a href=\"mailto:fdxgamess1@gmail.com\">fdxgamess1@gmail.com</a> adresinden fdxgames ile iletişime geçebilirsiniz.",
+      "pp.backGameBtn": "← Oyun Sayfasına Dön",
+      "pp.homeBtn": "fdxgames Ana Sayfa",
     },
     en: {
       "nav.about": "About",
@@ -112,6 +221,9 @@
       "games.releaseLabel": "RELEASE STATUS",
       "games.releaseValue": "Coming Soon — In Active Development",
       "games.notifyBtn": "Inquire / Contact Us",
+      "games.pageBtn": "View Game Page",
+      "games.privacyBtn": "Privacy Policy",
+      "nav.gamePage": "Last Shift",
       "gallery.t1": "Outpost",
       "gallery.t2": "Caverns",
       "gallery.t5": "Workbench",
@@ -124,11 +236,125 @@
       "contact.copyBtn": "Copy Email",
       "contact.copied": "Copied!",
       "footer.rights": "© 2026 fdxgames. All rights reserved.",
+      "footer.privacy": "Privacy Policy",
       "footer.top": "Back to Top ↑",
+
+      /* Dedicated Game Page (/last-shift/) */
+      "gp.breadcrumbGame": "Last Shift",
+      "gp.badgePlatform1": "Android · Google Play",
+      "gp.badgePlatform2": "Windows",
+      "gp.badgeOffline": "Offline · Ad-Free",
+      "gp.title": "Last Shift - Legacy",
+      "gp.lead":
+        "Your father's mining company was left to you — along with 248,000 credits of debt. Descend through layered alien worlds, command autonomous drones, defend underground outposts, and defeat each planet's Archive Guardian.",
+      "gp.ctaGallery": "Screenshots",
+      "gp.ctaFeatures": "Features",
+      "gp.ctaPrivacy": "Privacy Policy",
+      "gp.galleryKicker": "FIELD GALLERY",
+      "gp.galleryTitle": "Exploration, Base & Biomes",
+      "gp.planetsKicker": "THREE WORLDS",
+      "gp.planetsTitle": "Layered Alien Planets",
+      "gp.planetsDesc":
+        "Each planet features distinct underground strata, hazard zones, rare ores, and a multi-phase Archive Guardian.",
+      "gp.p1Tag": "FRONTIER WORLD",
+      "gp.p1Desc":
+        "Mine 7 native ores across sedimentary rims, crystal galleries, gas-leaking facilities, and thermal fissures.",
+      "gp.p2Tag": "CRYSTALLINE MOON",
+      "gp.p2Desc":
+        "Push through purple crystal strata, fast alien creatures, and an orbital Archive Guardian with upgraded gear.",
+      "gp.p3Tag": "VOLCANIC FOUNDRY",
+      "gp.p3Desc":
+        "Brave ember ash, red tuff, and intense thermal vents to extract rare osmium and pyriton veins.",
+      "gp.featKicker": "GAMEPLAY SYSTEMS",
+      "gp.featTitle": "Core Features",
+      "gp.f1Title": "21 Ores & Deep Strata Mining",
+      "gp.f1Desc":
+        "Balance O₂ supply, gas filters, heat insulation, and multi-tier pickaxe power as you dig deeper.",
+      "gp.f2Title": "Automated Outposts & Raids",
+      "gp.f2Desc":
+        "Clear underground vault chambers, convert them into production outposts, and fortify against incoming waves.",
+      "gp.f3Title": "Mining & Defense Drones",
+      "gp.f3Desc":
+        "Deploy tracked and flying mining units alongside cargo carriers for automated ore deliveries to base.",
+      "gp.f4Title": "Skill Tree & Gear Upgrades",
+      "gp.f4Desc":
+        "Unlock jetpacks, magnetic grapples, plasma guns, piercing/ricochet shots, and portable field caches.",
+      "gp.f5Title": "Archive Guardians",
+      "gp.f5Desc":
+        "Enter sealed vault arenas to battle colossal multi-phase bosses and uncover your father's testament.",
+      "gp.f6Title": "100% Offline & Ad-Free",
+      "gp.f6Desc":
+        "Zero accounts, zero ads, and no internet required — pure gameplay with all progress stored locally on your device.",
+      "gp.specsKicker": "TECHNICAL INFO",
+      "gp.specsTitle": "Release & Privacy Summary",
+      "gp.sDevLabel": "Developer",
+      "gp.sPkgLabel": "Package ID",
+      "gp.sVerLabel": "Version",
+      "gp.sPlatLabel": "Platforms",
+      "gp.sPlatVal": "Android 8.0+ / Windows 64-bit",
+      "gp.sLangLabel": "Languages",
+      "gp.sLangVal": "English (Last Shift) · Türkçe (Son Vardiya)",
+      "gp.sDataLabel": "Data Collection",
+      "gp.sDataVal": "None — 100% Offline & Ad-Free",
+
+      /* Privacy Policy Page (/last-shift/privacy-policy/) */
+      "pp.breadcrumbPolicy": "Privacy Policy",
+      "pp.kicker": "LEGAL & GOOGLE PLAY COMPLIANCE",
+      "pp.title": "Last Shift (Son Vardiya) — Privacy Policy",
+      "pp.subtitle":
+        "This Privacy Policy applies to the mobile and desktop game Last Shift (localized as Son Vardiya in Turkish), developed and published by fdxgames.",
+      "pp.metaAppLabel": "APP NAME",
+      "pp.metaAppVal": "Last Shift / Son Vardiya",
+      "pp.metaPkgLabel": "PACKAGE ID",
+      "pp.metaDevLabel": "DEVELOPER",
+      "pp.metaDateLabel": "LAST UPDATED",
+      "pp.metaDateVal": "December 8, 2026",
+      "pp.callout":
+        "<strong>Summary:</strong> Last Shift (Son Vardiya) is a 100% offline single-player game. fdxgames does not collect, store, process, sell, or share any personal or device data.",
+      "pp.h1": "1. Overview",
+      "pp.p1a":
+        "At <strong>fdxgames</strong>, we respect your privacy. <strong>Last Shift</strong> (shown as <strong>Son Vardiya</strong> in Turkish, package identifier <code>com.lastshift.game</code>) is a standalone single-player game designed to work completely offline without requiring user accounts, sign-ins, or online servers.",
+      "pp.h2": "2. Information We Do Not Collect",
+      "pp.p2a": "Last Shift <strong>does not collect</strong>, transmit, or share any of the following:",
+      "pp.l2_1": "Personal identifiers such as name, email address, phone number, or account credentials",
+      "pp.l2_2": "Precise or approximate location (GPS) data",
+      "pp.l2_3": "Advertising IDs (AAID/IDFA), device identifiers, crash telemetry, or usage analytics",
+      "pp.l2_4": "Photos, contacts, personal files, microphone recordings, or camera access",
+      "pp.l2_5": "Financial or payment card details",
+      "pp.h3": "3. Local Save Data & Offline Storage",
+      "pp.p3a":
+        "Your game progress (mined ores, credits and company debt, skill unlocks, outpost states, audio/language preferences, and in-game company name) is stored strictly locally in your device's private application storage.",
+      "pp.p3b":
+        "fdxgames cannot access these save files, and nothing is uploaded to external servers. Uninstalling the app or clearing app storage removes all locally stored save data.",
+      "pp.h4": "4. No Ads & No Third-Party Tracking SDKs",
+      "pp.p4a":
+        "Last Shift contains <strong>no advertisements</strong>, no ad networks, no third-party analytics tools, and no social login or behavioral tracking SDKs.",
+      "pp.h5": "5. Device Permissions",
+      "pp.p5a":
+        "The game does not request any sensitive runtime permissions such as camera, microphone, location, contacts, or external file access. Any standard engine-level network capability included by the runtime is not used to collect, transmit, or receive player or telemetry data.",
+      "pp.h6": "6. Children's Privacy",
+      "pp.p6a":
+        "Last Shift is intended for a general audience aged 13 and above. Because the game collects zero personal information from any user, we never knowingly or unknowingly collect data from children.",
+      "pp.h7": "7. Changes to This Privacy Policy",
+      "pp.p7a":
+        "If future updates introduce online features, this Privacy Policy will be updated accordingly prior to release, with the revised effective date posted on this page.",
+      "pp.h8": "8. Contact Us",
+      "pp.p8a":
+        "If you have any questions regarding this Privacy Policy or Last Shift, please contact fdxgames directly at <a href=\"mailto:fdxgamess1@gmail.com\">fdxgamess1@gmail.com</a>.",
+      "pp.backGameBtn": "← Back to Game Page",
+      "pp.homeBtn": "fdxgames Home",
     },
   };
 
-  let currentLang = "tr";
+  const urlParams = new URLSearchParams(window.location.search);
+  const queryLang = urlParams.get("lang");
+  const defaultLang =
+    queryLang === "en" || queryLang === "tr"
+      ? queryLang
+      : document.documentElement.dataset.defaultLang === "en"
+      ? "en"
+      : "tr";
+  let currentLang = defaultLang;
 
   const mainImg = document.getElementById("gallery-main-img");
   const captionEl = document.getElementById("gallery-caption");
@@ -183,13 +409,18 @@
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       if (key && dict[key]) {
-        if (dict[key].includes("<strong>")) {
+        if (dict[key].includes("<")) {
           el.innerHTML = dict[key];
         } else {
           el.textContent = dict[key];
         }
       }
     });
+
+    const pageTitle = lang === "tr" ? document.documentElement.dataset.titleTr : document.documentElement.dataset.titleEn;
+    if (pageTitle) {
+      document.title = pageTitle;
+    }
 
     if (langToggleBtn) {
       langToggleBtn.textContent = lang === "tr" ? "EN" : "TR";
@@ -200,6 +431,10 @@
     }
 
     updateCaptionForThumb(getActiveThumb());
+  }
+
+  if (currentLang !== "tr" || queryLang) {
+    applyLanguage(currentLang);
   }
 
   if (langToggleBtn) {

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html
+  lang="tr"
+  data-default-lang="tr"
+  data-title-tr="Son Vardiya - Miras — fdxgames"
+  data-title-en="Last Shift - Legacy — fdxgames"
+>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Son Vardiya - Miras — fdxgames</title>
+  <meta
+    name="description"
+    content="Son Vardiya (Last Shift) — fdxgames tarafından geliştirilen 2D pixel-art bilim kurgu madencilik, üs yönetimi ve keşif oyunu."
+  />
+  <meta property="og:title" content="Son Vardiya (Last Shift) — fdxgames" />
+  <meta
+    property="og:description"
+    content="Derin gezegenlere in, otonom dron filonu kur, outpostları savun ve Arşiv Muhafızı ile yüzleş."
+  />
+  <meta property="og:image" content="../assets/images/son-vardiya-outpost.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#06080e" />
+
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <canvas id="starfield" class="bg-starfield" aria-hidden="true"></canvas>
+  <div class="bg-nebula" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--amber" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--cyan" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../" class="brand" aria-label="fdxgames ana sayfa">
+        <img
+          class="brand-logo"
+          src="../assets/images/fdxgames-logo.png"
+          alt="fdxgames logo"
+          width="52"
+          height="34"
+        />
+        <span class="brand-name">fdx<span class="brand-accent">games</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana menü">
+        <a href="../#hakkimizda" data-i18n="nav.about">Hakkımızda</a>
+        <a href="../#oyunlarimiz" data-i18n="nav.games">Oyunlarımız</a>
+        <a href="./privacy-policy/" data-i18n="footer.privacy">Gizlilik Politikası</a>
+        <a href="../#iletisim" data-i18n="nav.contact">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="lang-toggle"
+          class="lang-btn"
+          aria-label="Dili değiştir"
+          title="TR / EN"
+        >
+          EN
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Game Hero -->
+    <section class="game-page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Sayfa yolu">
+          <a href="../">fdxgames</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="gp.breadcrumbGame">Son Vardiya</span>
+        </nav>
+
+        <div class="game-hero-card">
+          <img
+            class="game-hero-icon"
+            src="../assets/images/son-vardiya-icon.png"
+            alt="Son Vardiya / Last Shift ikon"
+            width="112"
+            height="112"
+          />
+
+          <div>
+            <div class="game-badges">
+              <span class="tag tag--amber" data-i18n="gp.badgePlatform1">Android · Google Play</span>
+              <span class="tag tag--cyan" data-i18n="gp.badgePlatform2">Windows</span>
+              <span class="tag tag--violet" data-i18n="gp.badgeOffline">Çevrimdışı · Reklamsız</span>
+            </div>
+
+            <h1 class="game-hero-title" data-i18n="gp.title">Son Vardiya - Miras</h1>
+
+            <p class="game-hero-lead" data-i18n="gp.lead">
+              Babanın madencilik şirketi sana kaldı — 248.000 kredilik borçları da öyle. Derin
+              katmanlara in, otonom dron filonu kur, yeraltı outpostlarını savun ve her gezegenin
+              Arşiv Muhafızı'nı yen.
+            </p>
+
+            <div class="game-actions-row">
+              <a href="#galeri" class="btn btn--primary" data-i18n="gp.ctaGallery">
+                Ekran Görüntüleri
+              </a>
+              <a href="#ozellikler" class="btn btn--ghost" data-i18n="gp.ctaFeatures">
+                Özellikler
+              </a>
+              <a href="./privacy-policy/" class="btn btn--outline" data-i18n="gp.ctaPrivacy">
+                Gizlilik Politikası
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Gallery -->
+    <section id="galeri" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="gp.galleryKicker">SAHA GÖRÜNTÜLERİ</span>
+          <h2 class="section-title" data-i18n="gp.galleryTitle">Keşif, Üs &amp; Biyomlar</h2>
+        </div>
+
+        <div class="game-media">
+          <div class="gallery-stage">
+            <img
+              id="gallery-main-img"
+              src="../assets/images/son-vardiya-outpost.jpg"
+              alt="Son Vardiya - Miras yeraltı maden üssü ve rayları"
+            />
+            <div class="stage-overlay">
+              <span class="coming-soon-badge" data-i18n="gp.badgePlatform1">
+                Android · Google Play
+              </span>
+              <span id="gallery-caption" class="stage-caption">
+                Yeraltı Maden Üssü &amp; Raylar
+              </span>
+            </div>
+          </div>
+
+          <div class="gallery-thumbs" role="tablist" aria-label="Oyun görselleri">
+            <button
+              type="button"
+              class="thumb-btn is-active"
+              role="tab"
+              aria-selected="true"
+              data-src="../assets/images/son-vardiya-outpost.jpg"
+              data-caption-tr="Yeraltı Maden Üssü & Raylar"
+              data-caption-en="Underground Mining Outpost & Rails"
+              data-alt-tr="Son Vardiya - Miras yeraltı maden üssü ve rayları"
+              data-alt-en="Last Shift - Legacy underground mining outpost and rails"
+            >
+              <img src="../assets/images/son-vardiya-outpost.jpg" alt="" loading="lazy" />
+              <span data-i18n="gallery.t1">Üs</span>
+            </button>
+
+            <button
+              type="button"
+              class="thumb-btn"
+              role="tab"
+              aria-selected="false"
+              data-src="../assets/images/son-vardiya-cave.jpg"
+              data-caption-tr="Derin Mağara Katmanları"
+              data-caption-en="Deep Cavern Strata"
+              data-alt-tr="Son Vardiya - Miras derin yeraltı mağaraları"
+              data-alt-en="Last Shift - Legacy deep underground caverns"
+            >
+              <img src="../assets/images/son-vardiya-cave.jpg" alt="" loading="lazy" />
+              <span data-i18n="gallery.t2">Mağara</span>
+            </button>
+
+            <button
+              type="button"
+              class="thumb-btn"
+              role="tab"
+              aria-selected="false"
+              data-src="../assets/images/planet-kepler.jpg"
+              data-caption-tr="Kepler–62f — Sınır Gezegeni"
+              data-caption-en="Kepler–62f — Frontier World"
+              data-alt-tr="Kepler–62f gezegeni yüzeyi ve maden kulesi"
+              data-alt-en="Kepler–62f planet surface and mining rig"
+            >
+              <img src="../assets/images/planet-kepler.jpg" alt="" loading="lazy" />
+              <span>Kepler–62f</span>
+            </button>
+
+            <button
+              type="button"
+              class="thumb-btn"
+              role="tab"
+              aria-selected="false"
+              data-src="../assets/images/planet-asterion.jpg"
+              data-caption-tr="Asterion — Kristal Ay"
+              data-caption-en="Asterion — Crystalline Moon"
+              data-alt-tr="Asterion mor kristal ay manzarası"
+              data-alt-en="Asterion purple crystalline moon landscape"
+            >
+              <img src="../assets/images/planet-asterion.jpg" alt="" loading="lazy" />
+              <span>Asterion</span>
+            </button>
+
+            <button
+              type="button"
+              class="thumb-btn"
+              role="tab"
+              aria-selected="false"
+              data-src="../assets/images/planet-pyra.jpg"
+              data-caption-tr="Pyra — Volkanik Dökümhane"
+              data-caption-en="Pyra — Volcanic Foundry"
+              data-alt-tr="Pyra volkanik endüstriyel gezegen manzarası"
+              data-alt-en="Pyra volcanic industrial planet landscape"
+            >
+              <img src="../assets/images/planet-pyra.jpg" alt="" loading="lazy" />
+              <span>Pyra</span>
+            </button>
+
+            <button
+              type="button"
+              class="thumb-btn"
+              role="tab"
+              aria-selected="false"
+              data-src="../assets/images/son-vardiya-workbench.jpg"
+              data-caption-tr="Mühendis Tezgâhı & Planlar"
+              data-caption-en="Engineer Workbench & Blueprints"
+              data-alt-tr="Son Vardiya - Miras mühendis tezgahı ve maden planı"
+              data-alt-en="Last Shift - Legacy engineer workbench and mine blueprint"
+            >
+              <img src="../assets/images/son-vardiya-workbench.jpg" alt="" loading="lazy" />
+              <span data-i18n="gallery.t5">Tezgâh</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planets -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="gp.planetsKicker">ÜÇ DÜNYA</span>
+          <h2 class="section-title" data-i18n="gp.planetsTitle">Katmanlı Gezegenler</h2>
+          <p class="section-desc" data-i18n="gp.planetsDesc">
+            Her gezegen kendine özgü yeraltı katmanları, tehlike bölgeleri, nadir cevherler ve
+            devasa bir Arşiv Muhafızı barındırır.
+          </p>
+        </div>
+
+        <div class="planets-grid">
+          <article class="planet-card">
+            <img
+              class="planet-cover"
+              src="../assets/images/planet-kepler.jpg"
+              alt="Kepler–62f"
+              loading="lazy"
+            />
+            <div class="planet-body">
+              <span class="tag tag--amber" data-i18n="gp.p1Tag">SINIR GEZEGENİ</span>
+              <h3>Kepler–62f</h3>
+              <p data-i18n="gp.p1Desc">
+                Tortul sınırlar, kristal galerileri, gaz sızıntılı tesisler ve termal yarıklar
+                arasında 7 yerli cevheri kaz.
+              </p>
+            </div>
+          </article>
+
+          <article class="planet-card">
+            <img
+              class="planet-cover"
+              src="../assets/images/planet-asterion.jpg"
+              alt="Asterion"
+              loading="lazy"
+            />
+            <div class="planet-body">
+              <span class="tag tag--violet" data-i18n="gp.p2Tag">KRİSTAL AY</span>
+              <h3>Asterion</h3>
+              <p data-i18n="gp.p2Desc">
+                Mor kristal tabakaları, hızlı uzaylı yaratıklar ve yüksek enerjili yörünge
+                muhafızına karşı gelişmiş donanımla ilerle.
+              </p>
+            </div>
+          </article>
+
+          <article class="planet-card">
+            <img
+              class="planet-cover"
+              src="../assets/images/planet-pyra.jpg"
+              alt="Pyra"
+              loading="lazy"
+            />
+            <div class="planet-body">
+              <span class="tag tag--cyan" data-i18n="gp.p3Tag">VOLKANİK DÖKÜMHANE</span>
+              <h3>Pyra</h3>
+              <p data-i18n="gp.p3Desc">
+                Kızıl kül, cüruf katmanları ve yoğun termal riskler altında nadir osmiyum ve pyriton
+                damarlarına ulaş.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section id="ozellikler" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="gp.featKicker">OYNANIŞ SİSTEMLERİ</span>
+          <h2 class="section-title" data-i18n="gp.featTitle">Temel Mekanikler</h2>
+        </div>
+
+        <div class="features-grid-6">
+          <article class="pillar-card">
+            <h3 data-i18n="gp.f1Title">21 Cevher &amp; Katmanlı Kazı</h3>
+            <p data-i18n="gp.f1Desc">
+              Derine indikçe O₂ yönetimi, gaz filtreleri, ısı yalıtımı ve çok kademeli kazma gücü
+              önem kazanır.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <h3 data-i18n="gp.f2Title">Otomatik Outpost &amp; Baskınlar</h3>
+            <p data-i18n="gp.f2Desc">
+              Mahzen odalarını temizle, üretim outpostlarına dönüştür, taret ve tahkimatlarla
+              dalgalara karşı savun.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <h3 data-i18n="gp.f3Title">Kazıcı &amp; Savunma Dronları</h3>
+            <p data-i18n="gp.f3Desc">
+              Paletli ve uçan kazıcı dronelar ile taşıyıcı gemiler kurarak üs deposuna sürekli cevher
+              akışı sağla.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <h3 data-i18n="gp.f4Title">Yetenek Ağacı &amp; Donanım</h3>
+            <p data-i18n="gp.f4Desc">
+              Jetpack, manyetik kanca, plazma tabancası, delme/sekme modları ve saha önbellekleri
+              ile stratejini kur.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <h3 data-i18n="gp.f5Title">Arşiv Muhafızları</h3>
+            <p data-i18n="gp.f5Desc">
+              Mühürlü mahzen arenalarında çok fazlı dev muhafızlarla savaş ve babanın bıraktığı
+              mirası çöz.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <h3 data-i18n="gp.f6Title">%100 Çevrimdışı &amp; Reklamsız</h3>
+            <p data-i18n="gp.f6Desc">
+              Hesap, internet bağlantısı veya reklam olmadan yalnızca saf oynanış; ilerlemen
+              cihazında güvenle saklanır.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specs & Privacy CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="gp.specsKicker">TEKNİK BİLGİLER</span>
+          <h2 class="section-title" data-i18n="gp.specsTitle">Sürüm &amp; Güvenlik Özeti</h2>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-card">
+            <span class="spec-label" data-i18n="gp.sDevLabel">Geliştirici</span>
+            <span class="spec-value">fdxgames</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-label" data-i18n="gp.sPkgLabel">Paket Kimliği</span>
+            <span class="spec-value"><code>com.lastshift.game</code></span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-label" data-i18n="gp.sVerLabel">Sürüm</span>
+            <span class="spec-value">1.0.0</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-label" data-i18n="gp.sPlatLabel">Platformlar</span>
+            <span class="spec-value" data-i18n="gp.sPlatVal">Android 8.0+ / Windows 64-bit</span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-label" data-i18n="gp.sLangLabel">Diller</span>
+            <span class="spec-value" data-i18n="gp.sLangVal">
+              Türkçe (Son Vardiya) · English (Last Shift)
+            </span>
+          </div>
+          <div class="spec-card">
+            <span class="spec-label" data-i18n="gp.sDataLabel">Veri Toplama</span>
+            <span class="spec-value" data-i18n="gp.sDataVal">
+              Yok — %100 Çevrimdışı &amp; Reklamsız
+            </span>
+          </div>
+        </div>
+
+        <div style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+          <a href="./privacy-policy/" class="btn btn--primary" data-i18n="gp.ctaPrivacy">
+            Gizlilik Politikası
+          </a>
+          <a href="mailto:fdxgamess1@gmail.com" class="btn btn--ghost" data-i18n="contact.sendBtn">
+            E-posta Gönder
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          class="footer-logo"
+          src="../assets/images/fdxgames-logo.png"
+          alt=""
+          width="34"
+          height="22"
+        />
+        <span class="brand-name">fdx<span class="brand-accent">games</span></span>
+        <span class="footer-sep" aria-hidden="true">•</span>
+        <span data-i18n="footer.rights">© 2026 fdxgames. Tüm hakları saklıdır.</span>
+      </div>
+      <div class="footer-links">
+        <a href="./privacy-policy/" data-i18n="footer.privacy">Gizlilik Politikası</a>
+        <a href="mailto:fdxgamess1@gmail.com">fdxgamess1@gmail.com</a>
+        <a href="#top" data-i18n="footer.top">Yukarı Çık ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
