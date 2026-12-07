@@ -72,7 +72,7 @@
       "gp.breadcrumbGame": "Son Vardiya",
       "gp.badgePlatform1": "Android · Google Play",
       "gp.badgePlatform2": "Windows",
-      "gp.badgeOffline": "Çevrimdışı · Reklamsız",
+      "gp.badgeOffline": "Çevrimdışı · Tek Oyunculu",
       "gp.title": "Son Vardiya - Miras",
       "gp.lead":
         "Babanın madencilik şirketi sana kaldı — 248.000 kredilik borçları da öyle. Derin katmanlara in, otonom dron filonu kur, yeraltı outpostlarını savun ve her gezegenin Arşiv Muhafızı'nı yen.",
@@ -111,20 +111,19 @@
       "gp.f5Title": "Arşiv Muhafızları",
       "gp.f5Desc":
         "Mühürlü mahzen arenalarında çok fazlı dev muhafızlarla savaş ve babanın bıraktığı mirası çöz.",
-      "gp.f6Title": "%100 Çevrimdışı & Reklamsız",
+      "gp.f6Title": "%100 Çevrimdışı Oynanış",
       "gp.f6Desc":
-        "Hesap, internet bağlantısı veya reklam olmadan yalnızca saf oynanış; ilerlemen cihazında güvenle saklanır.",
+        "Hesap veya internet bağlantısı olmadan yalnızca saf oynanış; ilerlemen cihazında güvenle saklanır.",
       "gp.specsKicker": "TEKNİK BİLGİLER",
       "gp.specsTitle": "Sürüm & Güvenlik Özeti",
       "gp.sDevLabel": "Geliştirici",
-      "gp.sPkgLabel": "Paket Kimliği",
       "gp.sVerLabel": "Sürüm",
       "gp.sPlatLabel": "Platformlar",
       "gp.sPlatVal": "Android 8.0+ / Windows 64-bit",
       "gp.sLangLabel": "Diller",
       "gp.sLangVal": "Türkçe (Son Vardiya) · English (Last Shift)",
       "gp.sDataLabel": "Veri Toplama",
-      "gp.sDataVal": "Yok — %100 Çevrimdışı & Reklamsız",
+      "gp.sDataVal": "Yok — %100 Çevrimdışı",
 
       /* Privacy Policy Page (/last-shift/privacy-policy/) */
       "pp.breadcrumbPolicy": "Gizlilik Politikası",
@@ -134,7 +133,6 @@
         "Bu gizlilik politikası, fdxgames tarafından geliştirilen Son Vardiya (İngilizce adıyla Last Shift) mobil ve masaüstü oyunu için geçerlidir.",
       "pp.metaAppLabel": "UYGULAMA ADI",
       "pp.metaAppVal": "Son Vardiya / Last Shift",
-      "pp.metaPkgLabel": "PAKET KİMLİĞİ",
       "pp.metaDevLabel": "GELİŞTİRİCİ",
       "pp.metaDateLabel": "SON GÜNCELLEME",
       "pp.metaDateVal": "8 Aralık 2026",
@@ -142,7 +140,7 @@
         "<strong>Özet:</strong> Son Vardiya (Last Shift) tamamen çevrimdışı oynanan tek oyunculu bir oyundur. fdxgames hiçbir kişisel veriyi toplamaz, saklamaz, işlemez, satmaz veya üçüncü taraflarla paylaşmaz.",
       "pp.h1": "1. Genel Bakış",
       "pp.p1a":
-        "<strong>fdxgames</strong> olarak oyuncu gizliliğine büyük önem veriyoruz. <strong>Son Vardiya</strong> (Google Play ve uluslararası sürümlerde <strong>Last Shift</strong>, paket kimliği <code>com.lastshift.game</code>), kullanıcı hesabı, giriş ekranı veya çevrimiçi sunucu bağlantısı gerektirmeden oynanabilecek şekilde tasarlanmıştır.",
+        "<strong>fdxgames</strong> olarak oyuncu gizliliğine büyük önem veriyoruz. <strong>Son Vardiya</strong> (Google Play ve uluslararası sürümlerde <strong>Last Shift</strong>), kullanıcı hesabı, giriş ekranı veya çevrimiçi sunucu bağlantısı gerektirmeden oynanabilecek şekilde tasarlanmıştır.",
       "pp.h2": "2. Toplamadığımız Veriler",
       "pp.p2a": "Oyunumuz aşağıdaki verilerin <strong>hiçbirini toplamaz</strong> veya sunuculara aktarmaz:",
       "pp.l2_1": "Ad, e-posta adresi, telefon numarası veya kullanıcı hesabı kimlik bilgileri",
@@ -155,9 +153,9 @@
         "Oyun içi ilerlemeniz (kazılan cevherler, kredi ve şirket borcu, yetenek ağacı, outpost durumları, ses/dil tercihleri ve şirket adı) yalnızca kendi cihazınızın yerel uygulama depolama alanında saklanır.",
       "pp.p3b":
         "Bu yerel kayıt dosyası fdxgames tarafından okunmaz veya dış sunuculara gönderilmez. Oyunu cihazınızdan kaldırdığınızda veya uygulama verilerini temizlediğinizde yerel kayıt dosyaları otomatik olarak silinir.",
-      "pp.h4": "4. Reklamlar, Analiz ve Üçüncü Taraf SDK'lar",
+      "pp.h4": "4. Üçüncü Taraf Servisler ve Analiz",
       "pp.p4a":
-        "Son Vardiya (Last Shift) içinde <strong>hiçbir reklam</strong>, reklam ağı SDK'sı, davranışsal izleme aracı veya üçüncü taraf veri analiz servisi bulunmamaktadır.",
+        "Son Vardiya (Last Shift) içinde üçüncü taraf veri analiz servisleri, sosyal medya girişi veya davranışsal izleme SDK'ları bulunmamaktadır.",
       "pp.h5": "5. Cihaz İzinleri",
       "pp.p5a":
         "Oyun; kamera, mikrofon, konum, kişiler veya harici depolama gibi hassas cihaz izinlerinin hiçbirini talep etmez. Oyun motoru derlemesinde yer alabilecek standart yerel ağ izni yalnızca cihaz içi varlık yükleme mekanizması tarafından kullanılmakta olup herhangi bir dış sunucuya veri gönderimi yapılmaz.",
@@ -243,7 +241,7 @@
       "gp.breadcrumbGame": "Last Shift",
       "gp.badgePlatform1": "Android · Google Play",
       "gp.badgePlatform2": "Windows",
-      "gp.badgeOffline": "Offline · Ad-Free",
+      "gp.badgeOffline": "Offline · Single-Player",
       "gp.title": "Last Shift - Legacy",
       "gp.lead":
         "Your father's mining company was left to you — along with 248,000 credits of debt. Descend through layered alien worlds, command autonomous drones, defend underground outposts, and defeat each planet's Archive Guardian.",
@@ -282,20 +280,19 @@
       "gp.f5Title": "Archive Guardians",
       "gp.f5Desc":
         "Enter sealed vault arenas to battle colossal multi-phase bosses and uncover your father's testament.",
-      "gp.f6Title": "100% Offline & Ad-Free",
+      "gp.f6Title": "100% Offline Gameplay",
       "gp.f6Desc":
-        "Zero accounts, zero ads, and no internet required — pure gameplay with all progress stored locally on your device.",
+        "Zero accounts and no internet required — pure gameplay with all progress stored locally on your device.",
       "gp.specsKicker": "TECHNICAL INFO",
       "gp.specsTitle": "Release & Privacy Summary",
       "gp.sDevLabel": "Developer",
-      "gp.sPkgLabel": "Package ID",
       "gp.sVerLabel": "Version",
       "gp.sPlatLabel": "Platforms",
       "gp.sPlatVal": "Android 8.0+ / Windows 64-bit",
       "gp.sLangLabel": "Languages",
       "gp.sLangVal": "English (Last Shift) · Türkçe (Son Vardiya)",
       "gp.sDataLabel": "Data Collection",
-      "gp.sDataVal": "None — 100% Offline & Ad-Free",
+      "gp.sDataVal": "None — 100% Offline",
 
       /* Privacy Policy Page (/last-shift/privacy-policy/) */
       "pp.breadcrumbPolicy": "Privacy Policy",
@@ -305,7 +302,6 @@
         "This Privacy Policy applies to the mobile and desktop game Last Shift (localized as Son Vardiya in Turkish), developed and published by fdxgames.",
       "pp.metaAppLabel": "APP NAME",
       "pp.metaAppVal": "Last Shift / Son Vardiya",
-      "pp.metaPkgLabel": "PACKAGE ID",
       "pp.metaDevLabel": "DEVELOPER",
       "pp.metaDateLabel": "LAST UPDATED",
       "pp.metaDateVal": "December 8, 2026",
@@ -313,7 +309,7 @@
         "<strong>Summary:</strong> Last Shift (Son Vardiya) is a 100% offline single-player game. fdxgames does not collect, store, process, sell, or share any personal or device data.",
       "pp.h1": "1. Overview",
       "pp.p1a":
-        "At <strong>fdxgames</strong>, we respect your privacy. <strong>Last Shift</strong> (shown as <strong>Son Vardiya</strong> in Turkish, package identifier <code>com.lastshift.game</code>) is a standalone single-player game designed to work completely offline without requiring user accounts, sign-ins, or online servers.",
+        "At <strong>fdxgames</strong>, we respect your privacy. <strong>Last Shift</strong> (shown as <strong>Son Vardiya</strong> in Turkish) is a standalone single-player game designed to work completely offline without requiring user accounts, sign-ins, or online servers.",
       "pp.h2": "2. Information We Do Not Collect",
       "pp.p2a": "Last Shift <strong>does not collect</strong>, transmit, or share any of the following:",
       "pp.l2_1": "Personal identifiers such as name, email address, phone number, or account credentials",
@@ -326,9 +322,9 @@
         "Your game progress (mined ores, credits and company debt, skill unlocks, outpost states, audio/language preferences, and in-game company name) is stored strictly locally in your device's private application storage.",
       "pp.p3b":
         "fdxgames cannot access these save files, and nothing is uploaded to external servers. Uninstalling the app or clearing app storage removes all locally stored save data.",
-      "pp.h4": "4. No Ads & No Third-Party Tracking SDKs",
+      "pp.h4": "4. Third-Party Services & Analytics",
       "pp.p4a":
-        "Last Shift contains <strong>no advertisements</strong>, no ad networks, no third-party analytics tools, and no social login or behavioral tracking SDKs.",
+        "Last Shift does not include any third-party analytics services, social logins, or behavioral tracking SDKs.",
       "pp.h5": "5. Device Permissions",
       "pp.p5a":
         "The game does not request any sensitive runtime permissions such as camera, microphone, location, contacts, or external file access. Any standard engine-level network capability included by the runtime is not used to collect, transmit, or receive player or telemetry data.",
